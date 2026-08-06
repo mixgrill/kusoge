@@ -37,15 +37,18 @@ export class StageScene extends BaseScene implements IGameService{
     private lastPlayerY: number = 0;
     private lastPlayerAngle: number = 0;
     preload():void{
-        this.load.svg("player", "/assets/00.me.svg");
-        this.load.svg("jagaimo", "/assets/01.jaga.svg")
-        this.load.svg("p.bullet", "/assets/02.playerbullet.svg")
-        this.load.image("niboshi1", '/assets/03.niboshi1.png')
-        this.load.image("niboshi2", '/assets/04.niboshi2.png')
-        this.load.image("boss", '/assets/06.boss.png')
-        this.load.image("konbu", '/assets/05.konbu.png')
-        this.load.image('tile', '/assets/99.tile.svg');
-        this.load.image('mirror', '/assets/07.mirrorball.png');
+        console.log(import.meta.env.BASE_URL);
+        const BASE =import.meta.env.BASE_URL;
+        this.load.svg("player", `${BASE}assets/00.me.svg`);
+        this.load.svg("jagaimo", `${BASE}assets/01.jaga.svg`);
+        this.load.svg("p.bullet", `${BASE}assets/02.playerbullet.svg`);
+
+        this.load.image("niboshi1", `${BASE}assets/03.niboshi1.png`);
+        this.load.image("niboshi2", `${BASE}assets/04.niboshi2.png`);
+        this.load.image("boss", `${BASE}assets/06.boss.png`);
+        this.load.image("konbu", `${BASE}assets/05.konbu.png`);
+        this.load.image("tile", `${BASE}assets/99.tile.svg`);
+        this.load.image("mirror", `${BASE}assets/07.mirrorball.png`);
     }
     private initSpawnCatalog():void{
         //プレイヤーのスポーン
@@ -58,7 +61,7 @@ export class StageScene extends BaseScene implements IGameService{
         });
         //弾丸のスポーン
         this.spawnCatalog.set('p.bullet',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const bulletSprite = this.add.sprite(param.x, param.y, param.texture ).setDepth(10);
             const movement = new GenericMovement(param.extraInfo.speed, param.extraInfo.angle, 1.1, 700);
             //const movement = new GravityMovement(100, 45, 1.1, 700,200);
@@ -67,7 +70,7 @@ export class StageScene extends BaseScene implements IGameService{
         });
         //煮干しのスポーン
         this.spawnCatalog.set('e.niboshi',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const extraInfo = param.extraInfo;
             const niboshiSprite = this.add.sprite(param.x, param.y, param.texture ).setDepth(9);
             if(extraInfo.angle){
@@ -87,7 +90,7 @@ export class StageScene extends BaseScene implements IGameService{
         });
         //じゃがいものスポーン
         this.spawnCatalog.set('e.jaga',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const extraInfo = param.extraInfo;
             const jagaimoSprite = this.add.sprite(param.x, param.y, param.texture ).setDepth(9);
             if(extraInfo.angle){
@@ -107,21 +110,21 @@ export class StageScene extends BaseScene implements IGameService{
         });
         //昆布のスポーン
         this.spawnCatalog.set('e.konbu',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const konbuSprite = this.add.sprite(param.x, param.y, param.texture).setDepth(9);
             const konbu = Konbu.create(this,konbuSprite,this);
             this.actors.add(konbu);
         });
         //ボスのスポーン
         this.spawnCatalog.set('e.boss',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const bossSprite = this.add.sprite(param.x, param.y, param.texture ).setDepth(9);
             const boss = Boss.create(this,bossSprite,this);
             this.actors.add(boss);
         });
         //ミラーボールのスポーン
         this.spawnCatalog.set('e.mirror',(param:SpawnParam)=>{
-            console.log(param);
+            //console.log(param);
             const mirrorSprite = this.add.sprite(param.x, param.y, param.texture ).setDepth(8);
             const mirror = MirrorBall.create(this,mirrorSprite,this);
             this.actors.add(mirror);

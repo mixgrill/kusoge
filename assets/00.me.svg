@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="36" height="60" viewBox="0 0 36 60">
+
+  <!-- アイス -->
+  <rect x="2" y="2" width="32" height="38" rx="12"
+        fill="#7fd8ff"
+        stroke="#4aa3cc"
+        stroke-width="2"/>
+
+  <!-- ハイライト -->
+  <ellipse cx="12" cy="12" rx="5" ry="8"
+           fill="white" opacity="0.35"/>
+
+  <!-- 棒 -->
+  <rect x="15" y="40" width="6" height="18" rx="3"
+        fill="#d8b36a"
+        stroke="#b58a4b"
+        stroke-width="1"/>
+
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 32" width="16" height="32" shape-rendering="crispEdges">
+  <!-- パレット:
+       #0B1B3D = アウトライン（濃い夜空・氷の影）
+       #1E40AF = ディープブルー（深み）
+       #38BDF8 = ライトアイスブルー（基調）
+       #E0F2FE = アイシーホワイト（ハイライト・結晶感）
+  -->
+  <!-- 輪郭・影 -->
+  <path fill="#0B1B3D" d="M6,0 h4 v2 h2 v2 h2 v6 h-2 v14 h-2 v6 h-4 v-6 h-2 v-14 h-2 v-6 h2 v-2 h2 v-2 z"/>
+  
+  <!-- 本体ベース（ブルー） -->
+  <path fill="#1E40AF" d="M6,2 h4 v2 h2 v2 h2 v6 h-2 v12 h-2 v6 h-4 v-6 h-2 v-12 h-2 v-6 h2 v-2 h2 v-2 z"/>
+  
+  <!-- 氷の面・明部 -->
+  <path fill="#38BDF8" d="M6,4 h4 v2 h2 v4 h-2 v14 h-2 v6 h-2 v-6 h-2 v-14 h2 v-4 z"/>
+  
+  <!-- シャープなハイライト（氷の輝き） -->
+  <rect x="6" y="6" width="2" height="12" fill="#E0F2FE"/>
+  <rect x="8" y="10" width="2" height="8" fill="#E0F2FE"/>
+  <rect x="6" y="24" width="4" height="2" fill="#E0F2FE"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40" width="32" height="40" shape-rendering="crispEdges">
+  <!-- パレット:
+       #4A2E18 = 外殻（ダークブラウン）
+       #8B5A2B = 本体（ブラウン）
+       #C68B59 = ハイライト・ベース
+       #2A1808 = 芽の穴
+  -->
+  <!-- 外殻（輪郭） -->
+  <path fill="#4A2E18" d="M10,2 h12 v2 h2 v2 h2 v2 h2 v4 h2 v12 h-2 v4 h-2 v2 h-2 v2 h-12 v-2 h-2 v-2 h-2 v-4 h-2 v-12 h2 v-4 h2 v-2 h2 v-2 z"/>
+  
+  <!-- 本体ベース -->
+  <path fill="#8B5A2B" d="M10,4 h12 v2 h2 v2 h2 v4 h2 v10 h-2 v4 h-2 v2 h-2 v2 h-10 v-2 h-2 v-2 h-2 v-4 h-2 v-10 h2 v-4 h2 v-2 z"/>
+  
+  <!-- 明部・ハイライト -->
+  <path fill="#C68B59" d="M10,6 h8 v2 h2 v2 h2 v4 h-2 v2 h-6 v-2 h-6 v-4 h2 v-2 z"/>
+  <rect x="8" y="18" width="6" height="6" fill="#C68B59"/>
+  <rect x="18" y="22" width="6" height="6" fill="#C68B59"/>
+  <rect x="12" y="30" width="6" height="4" fill="#C68B59"/>
+
+  <!-- 芽（ポツポツとした窪み） -->
+  <rect x="12" y="8" width="2" height="2" fill="#2A1808"/>
+  <rect x="20" y="14" width="2" height="2" fill="#2A1808"/>
+  <rect x="8" y="24" width="2" height="2" fill="#2A1808"/>
+  <rect x="22" y="28" width="2" height="2" fill="#2A1808"/>
+  <rect x="14" y="34" width="2" height="2" fill="#2A1808"/>
+</svg>
